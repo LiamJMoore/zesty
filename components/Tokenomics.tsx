@@ -1,63 +1,63 @@
 import React from 'react';
-import { PieChart, TrendingUp, Lock } from 'lucide-react';
+import { Gem, Shield, Zap } from 'lucide-react';
 
 const Tokenomics: React.FC = () => {
   return (
-    <section id="tokenomics" className="py-24 bg-zesty-dark relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,#222_0%,#000_100%)]"></div>
-      {/* Moving grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(0,255,255,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(0,255,255,0.1)_1px,transparent_1px)] bg-[size:40px_40px] animate-[pulse_4s_infinite]"></div>
-
+    <section id="tokenomics" className="py-24 bg-zesty-void relative overflow-hidden">
+      {/* Background */}
+      <div className="absolute inset-0 bg-mythical-gradient opacity-50"></div>
+      
       <div className="container mx-auto px-4 relative z-10">
-        <h2 className="text-6xl md:text-8xl font-comic text-center text-white mb-20 drop-shadow-[4px_4px_0px_#FF00FF]">
-          <span className="text-zesty-cyan">TOKEN</span>OMICS
+        <h2 className="text-6xl md:text-8xl font-comic text-center text-white mb-20 drop-shadow-[0_0_15px_rgba(255,0,255,0.5)]">
+          SACRED <span className="text-transparent bg-clip-text bg-gradient-to-r from-zesty-cyan to-zesty-pink">GEOMETRY</span>
         </h2>
 
-        <div className="grid md:grid-cols-2 gap-16 items-center">
+        <div className="grid md:grid-cols-3 gap-8">
             
-            {/* Left side: Stats */}
-            <div className="space-y-8">
-                <div className="bg-black/80 border-2 border-zesty-pink p-8 rounded-tr-3xl rounded-bl-3xl shadow-[0_0_20px_rgba(255,0,255,0.3)] hover:shadow-[0_0_40px_rgba(255,0,255,0.6)] transition-shadow group">
-                    <div className="flex items-center gap-4 mb-2">
-                        <TrendingUp className="text-zesty-pink w-10 h-10 group-hover:animate-bounce" />
-                        <h3 className="text-3xl font-bold font-comic text-white">SUPPLY</h3>
+            {/* Card 1 */}
+            <div className="relative group">
+                <div className="absolute inset-0 bg-zesty-pink rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+                <div className="relative bg-black border border-gray-800 p-8 rounded-2xl h-full hover:border-zesty-pink transition-colors flex flex-col items-center text-center">
+                    <div className="bg-zesty-pink/10 p-4 rounded-full mb-6 group-hover:rotate-12 transition-transform">
+                        <Gem className="w-12 h-12 text-zesty-pink" />
                     </div>
-                    <p className="text-4xl md:text-5xl font-mono text-zesty-cyan animate-pulse">1,000,000,000</p>
-                    <p className="text-gray-400 text-sm mt-2 font-bold uppercase tracking-widest">1 Billion $SZN</p>
-                </div>
-
-                <div className="bg-black/80 border-2 border-zesty-yellow p-8 rounded-tl-3xl rounded-br-3xl shadow-[0_0_20px_rgba(250,255,0,0.3)] hover:shadow-[0_0_40px_rgba(250,255,0,0.6)] transition-shadow group ml-0 md:ml-8">
-                    <div className="flex items-center gap-4 mb-2">
-                        <PieChart className="text-zesty-yellow w-10 h-10 group-hover:rotate-180 transition-transform duration-500" />
-                        <h3 className="text-3xl font-bold font-comic text-white">TAXES</h3>
-                    </div>
-                    <p className="text-4xl md:text-5xl font-mono text-white">0% / 0%</p>
-                    <p className="text-gray-400 text-sm mt-2 font-bold uppercase tracking-widest">Pure Zest. No Tax.</p>
-                </div>
-
-                <div className="bg-black/80 border-2 border-zesty-cyan p-8 rounded-tr-3xl rounded-bl-3xl shadow-[0_0_20px_rgba(0,255,255,0.3)] hover:shadow-[0_0_40px_rgba(0,255,255,0.6)] transition-shadow group">
-                    <div className="flex items-center gap-4 mb-2">
-                        <Lock className="text-zesty-cyan w-10 h-10 group-hover:scale-125 transition-transform" />
-                        <h3 className="text-3xl font-bold font-comic text-white">LIQUIDITY</h3>
-                    </div>
-                    <p className="text-4xl md:text-5xl font-mono text-zesty-pink">BURNED</p>
-                    <p className="text-gray-400 text-sm mt-2 font-bold uppercase tracking-widest">Keys thrown in the ocean</p>
+                    <h3 className="text-2xl font-bold font-comic text-white mb-2">TOTAL SUPPLY</h3>
+                    <p className="text-4xl font-mono text-zesty-pink font-bold">1B</p>
+                    <p className="text-gray-500 mt-4 text-sm">One Billion Divine Shards</p>
                 </div>
             </div>
 
-            {/* Right side: Visual */}
-            <div className="relative flex items-center justify-center">
-                <div className="w-80 h-80 md:w-96 md:h-96 rounded-full border-[12px] border-dashed border-gray-800 flex items-center justify-center relative animate-spin-slow">
-                    <div className="absolute inset-0 border-t-[12px] border-zesty-pink rounded-full blur-sm"></div>
-                    <div className="absolute inset-4 border-r-[12px] border-zesty-cyan rounded-full blur-sm"></div>
-                    <div className="absolute inset-8 border-b-[12px] border-zesty-yellow rounded-full blur-sm"></div>
-                </div>
-                
-                <div className="absolute text-center p-12 bg-black border-4 border-white rounded-full w-64 h-64 flex flex-col items-center justify-center z-10 shadow-[0_0_50px_rgba(255,0,255,0.5)] animate-float">
-                    <span className="text-7xl filter drop-shadow-[0_0_10px_rgba(255,255,0,0.8)]">🍋</span>
-                    <span className="font-comic text-3xl text-white mt-4 rotate-[-5deg] block text-zesty-cyan">100% ZEST</span>
+            {/* Card 2 */}
+            <div className="relative group">
+                <div className="absolute inset-0 bg-mythical-gold rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+                <div className="relative bg-black border border-gray-800 p-8 rounded-2xl h-full hover:border-mythical-gold transition-colors flex flex-col items-center text-center">
+                    <div className="bg-mythical-gold/10 p-4 rounded-full mb-6 group-hover:scale-110 transition-transform">
+                        <Shield className="w-12 h-12 text-mythical-gold" />
+                    </div>
+                    <h3 className="text-2xl font-bold font-comic text-white mb-2">TAXES</h3>
+                    <p className="text-4xl font-mono text-mythical-gold font-bold">0/0</p>
+                    <p className="text-gray-500 mt-4 text-sm">No Tithings Required</p>
                 </div>
             </div>
+
+            {/* Card 3 */}
+            <div className="relative group">
+                <div className="absolute inset-0 bg-zesty-cyan rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+                <div className="relative bg-black border border-gray-800 p-8 rounded-2xl h-full hover:border-zesty-cyan transition-colors flex flex-col items-center text-center">
+                    <div className="bg-zesty-cyan/10 p-4 rounded-full mb-6 group-hover:animate-pulse">
+                        <Zap className="w-12 h-12 text-zesty-cyan" />
+                    </div>
+                    <h3 className="text-2xl font-bold font-comic text-white mb-2">LIQUIDITY</h3>
+                    <p className="text-4xl font-mono text-zesty-cyan font-bold">BURNED</p>
+                    <p className="text-gray-500 mt-4 text-sm">Offered to the Void</p>
+                </div>
+            </div>
+
+        </div>
+
+        {/* Bottom Text */}
+        <div className="mt-20 text-center">
+            <p className="text-mythical-gold font-mono text-sm tracking-[0.5em] animate-pulse">PURE ZEST. NO CORRUPTION.</p>
         </div>
       </div>
     </section>

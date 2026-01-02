@@ -14,24 +14,28 @@
               'zesty-pink': '#FF00FF',
               'zesty-cyan': '#00FFFF',
               'zesty-yellow': '#FAFF00',
-              'zesty-dark': '#0a0a0a',
-              'acid-green': '#ccff00',
+              'zesty-dark': '#050505',
+              'zesty-void': '#020202',
+              'mythical-gold': '#FFD700',
             },
             fontFamily: {
               'comic': ['Bangers', 'cursive'],
               'sans': ['Inter', 'sans-serif'],
             },
             backgroundImage: {
-              'trippy-gradient': 'linear-gradient(45deg, #FF00FF, #00FFFF, #FAFF00, #FF00FF)',
+              'mythical-gradient': 'linear-gradient(to bottom, #050505, #1a0b1a)',
+              'holy-light': 'conic-gradient(from 180deg at 50% 50%, #00FFFF 0deg, #FF00FF 120deg, #FAFF00 240deg, #00FFFF 360deg)',
             },
             animation: {
               'wiggle': 'wiggle 1s ease-in-out infinite',
-              'float': 'float 3s ease-in-out infinite',
-              'spin-slow': 'spin 8s linear infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'float-delayed': 'float 6s ease-in-out 3s infinite',
+              'spin-slow': 'spin 12s linear infinite',
+              'spin-reverse': 'spin 15s linear infinite reverse',
               'marquee': 'marquee 20s linear infinite',
               'hue': 'hue 5s infinite linear',
-              'glitch': 'glitch 1s infinite linear alternate-reverse',
-              'pulse-fast': 'pulse 0.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'aura': 'aura 4s ease-in-out infinite alternate',
             },
             keyframes: {
               wiggle: {
@@ -50,13 +54,9 @@
                 '0%': { filter: 'hue-rotate(0deg)' },
                 '100%': { filter: 'hue-rotate(360deg)' },
               },
-              glitch: {
-                '0%': { transform: 'translate(2px,0) skew(0deg)' },
-                '20%': { transform: 'translate(-2px,0) skew(0deg)' },
-                '40%': { transform: 'translate(0,0) skew(0deg)' },
-                '60%': { transform: 'translate(0,0) skew(0deg)' },
-                '80%': { transform: 'translate(0,0) skew(0deg)' },
-                '100%': { transform: 'translate(0,0) skew(0deg)' },
+              aura: {
+                '0%': { boxShadow: '0 0 20px #FF00FF, 0 0 40px #00FFFF' },
+                '100%': { boxShadow: '0 0 50px #FF00FF, 0 0 80px #FAFF00' },
               }
             }
           }
@@ -69,18 +69,24 @@
         color: white;
         overflow-x: hidden;
       }
-      .neon-text {
-        text-shadow: 0 0 10px #FF00FF, 0 0 20px #00FFFF, 0 0 30px #FAFF00;
-      }
       .trippy-text {
          -webkit-text-stroke: 1px black; 
          text-shadow: 3px 3px 0px #FF00FF, -3px -3px 0px #00FFFF;
       }
+      .mythical-text {
+        text-shadow: 0 0 10px rgba(255, 0, 255, 0.8), 0 0 20px rgba(0, 255, 255, 0.8), 0 0 30px rgba(250, 255, 0, 0.8);
+      }
       .glass-panel {
-        background: rgba(10, 10, 10, 0.6);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(10, 10, 10, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .text-glow {
+        text-shadow: 0 0 10px currentColor;
       }
     </style>
   <script type="importmap">
